@@ -1,0 +1,26 @@
+server:
+  port: 8085
+
+spring:
+  datasource:
+    url: jdbc:sqlite:foodbridge.db
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+foodbridge:
+  jwtSecret: SecretKeyToValidateSignatureOfJWTPrivateClaimsMustBeLongerThan256Bits
+  jwtExpirationMs: 900000
+  jwtRefreshExpirationMs: 604800000
+
+google:
+  maps:
+    api:
+      key: AIzaSyFakeApiKeyForMaps
+  gemini:
+    api:
+      key: FakeGeminiApiKeyForFreshnessVision
